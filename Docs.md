@@ -68,6 +68,7 @@ async function getNetworks () {
 getNetworks();```
 
 ## Dexes
+
 [.getDexes(network)](https://github.com/xooolod/Geckotail/blob/main/index.js#L144)
 Gets a list of supported dexes on a network
 Parameters: 
