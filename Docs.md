@@ -65,7 +65,8 @@ async function getNetworks () {
     console.log(networks); 
 }
 
-getNetworks(); ```
+getNetworks();
+```
 
 ## Dexes
 
